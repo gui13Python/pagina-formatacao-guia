@@ -6,217 +6,217 @@
     "passos": ["Abra Recursos Opcionais do Windows e ative o Windows Sandbox.", "Reinicie o PC quando pedido.", "Abra o Sandbox, teste o programa e feche: nada fica no sistema."]
   },
   {
-    "data": "2029-02-08",
+    "data": "2029-02-02",
     "titulo": "Configure um pino de recuperação da conta Microsoft",
     "texto": "Ajuda se você perder acesso ao e-mail de recuperação.",
     "passos": ["Acesse account.microsoft.com no navegador.", "Abra Segurança, Opções avançadas de segurança.", "Gere e guarde os códigos de recuperação fora do PC."]
   },
   {
-    "data": "2029-02-15",
+    "data": "2029-02-03",
     "titulo": "Ative o modo de jogo se notar stutter",
     "texto": "Reduz interrupções enquanto o jogo está em primeiro plano.",
     "passos": ["Abra Configurações, Jogos, Modo de Jogo.", "Ative o Modo de Jogo.", "Teste com o jogo fechado e aberto para comparar."]
   },
   {
-    "data": "2029-02-22",
+    "data": "2029-02-04",
     "titulo": "Faça uma limpeza nos arquivos de cache do navegador",
     "texto": "Cache corrompido causa páginas desatualizadas e erros estranhos.",
     "passos": ["Aperte Ctrl + Shift + Delete no navegador.", "Marque Imagens e arquivos em cache.", "Escolha Todo o período e limpe."]
   },
   {
-    "data": "2029-03-01",
+    "data": "2029-02-05",
     "titulo": "Crie um ponto de restauração antes de atualizar o Windows",
     "texto": "Atualizações grandes podem quebrar drivers antigos.",
     "passos": ["Abra Criar um ponto de restauração.", "Ative a proteção no disco C:.", "Crie um ponto com nome claro antes de atualizar."]
   },
   {
-    "data": "2029-03-08",
+    "data": "2029-02-06",
     "titulo": "Verifique os cabos internos do PC após transportar",
     "texto": "Movimentação solta conectores e causa tela preta.",
     "passos": ["Desligue o PC e tire da tomada.", "Confira cabo de energia da placa-mãe e da CPU.", "Reconecte SATA e painel frontal com cuidado."]
   },
   {
-    "data": "2029-03-15",
+    "data": "2029-02-07",
     "titulo": "Use o recurso de Vista de Tarefas para acompanhar consumo",
     "texto": "Mostra histórico de uso de CPU, memória, disco e rede.",
     "passos": ["Abra o Gerenciador de Tarefas, aba Desempenho.", "Abra o Monitor de Recursos.", "Observe por alguns minutos o que oscila mais."]
   },
   {
-    "data": "2029-03-22",
+    "data": "2029-02-08",
     "titulo": "Configure o Wi-Fi para rede privada em casa",
     "texto": "Evita expor o PC a outras máquinas da rede.",
     "passos": ["Abra Configurações, Rede e Internet, Wi-Fi.", "Clique na rede conectada, Propriedades.", "Escolha Perfil de rede: Privada."]
   },
   {
-    "data": "2029-03-29",
+    "data": "2029-02-09",
     "titulo": "Desative o Compartilhamento de Arquivos Públicos",
     "texto": "Pasta compartilhada por padrão é risco em redes públicas.",
     "passos": ["Abra o Painel de Controle, Central de Rede e Compartilhamento.", "Abra Configurações de compartilhamento avançadas.", "Desative o compartilhamento público em todos os perfis."]
   },
   {
-    "data": "2029-04-05",
+    "data": "2029-02-10",
     "titulo": "Use o recurso de Restauração de Arquivos do OneDrive",
     "texto": "Volta o arquivo a uma versão anterior mesmo após sincronizar.",
     "passos": ["Clique com o botão direito no arquivo no OneDrive.", "Escolha Histórico de versões.", "Restaure a versão desejada e confira."]
   },
   {
-    "data": "2029-04-12",
+    "data": "2029-02-11",
     "titulo": "Atualize o driver de áudio pelo site do fabricante",
     "texto": "Drivers genéricos causam chiado e microfone mudo em chamadas.",
     "passos": ["Identifique o modelo da placa ou do notebook.", "Baixe o driver de áudio no site oficial.", "Instale e reinicie o PC."]
   },
   {
-    "data": "2029-04-19",
+    "data": "2029-02-12",
     "titulo": "Configure atalhos para abrir pastas favoritas",
     "texto": "Acesso rápido sem navegar pelo Explorador.",
     "passos": ["Pressione Win + E para abrir o Explorador.", "Clique com o botão direito na pasta favorita.", "Escolha Fixar no Acesso Rápido."]
   },
   {
-    "data": "2029-04-26",
+    "data": "2029-02-13",
     "titulo": "Limpe o cache do Windows Update se falhar",
     "texto": "Atualização travada geralmente é cache corrompido.",
     "passos": ["Pare o serviço Windows Update em Serviços.", "Apague o conteúdo de C:\\Windows\\SoftwareDistribution\\Download.", "Inicie o serviço e verifique atualizações de novo."]
   },
   {
-    "data": "2029-05-03",
+    "data": "2029-02-14",
     "titulo": "Faça uma varredura de drivers desatualizados",
     "texto": "Drivers antigos causam instabilidade e falhas de segurança.",
     "passos": ["Abra o Gerenciador de Dispositivos.", "Procure alertas amarelos.", "Atualize apenas pelo site do fabricante."]
   },
   {
-    "data": "2029-05-10",
+    "data": "2029-02-15",
     "titulo": "Ative o modo de economia de energia em notebooks",
     "texto": "Aumenta a autonomia em viagens e reuniões.",
     "passos": ["Abra Configurações, Sistema, Energia e bateria.", "Ative Economia de bateria.", "Defina o nível em que ela ativa automaticamente."]
   },
   {
-    "data": "2029-05-17",
+    "data": "2029-02-16",
     "titulo": "Crie uma pasta para arquivos temporários de downloads",
     "texto": "Facilita revisar o que baixou antes de guardar.",
     "passos": ["Crie a pasta Downloads_2029.", "Configure o navegador para baixar nela.", "Revise e mova o que for útil."]
   },
   {
-    "data": "2029-05-24",
+    "data": "2029-02-17",
     "titulo": "Use o Verificador de Integridade do PC",
     "texto": "Ajuda a saber se o PC atende aos requisitos do Windows mais recente.",
     "passos": ["Baixe o Verificador de Integridade do PC no site da Microsoft.", "Execute e confira o resultado.", "Anote o que precisa ser atualizado."]
   },
   {
-    "data": "2029-05-31",
+    "data": "2029-02-18",
     "titulo": "Desative a inicialização automática do OneDrive se não usar",
     "texto": "Evita consumo de rede e sincronização indesejada.",
     "passos": ["Clique com o botão direito no ícone do OneDrive.", "Abra Configurações.", "Desative Iniciar o OneDrive quando entrar no Windows."]
   },
   {
-    "data": "2029-06-07",
+    "data": "2029-02-19",
     "titulo": "Verifique a temperatura do CPU em uso normal",
     "texto": "Temperatura alta indica pasta térmica seca ou ventoinha suja.",
     "passos": ["Instale um monitor de temperatura confiável.", "Observe em uso leve e em carga.", "Se passar de 85 °C em carga, faça manutenção."]
   },
   {
-    "data": "2029-06-14",
+    "data": "2029-02-20",
     "titulo": "Configure um tema escuro para reduzir cansaço visual",
     "texto": "Ajuda em ambientes com pouca luz.",
     "passos": ["Abra Configurações, Personalização, Cores.", "Escolha Modo escuro.", "Ajuste o contraste e o brilho noturno se precisar."]
   },
   {
-    "data": "2029-06-21",
+    "data": "2029-02-21",
     "titulo": "Use o Gerenciador de Tarefas para encerrar app travado",
     "texto": "Resolve tela congelada sem reiniciar o PC.",
     "passos": ["Aperte Ctrl + Shift + Esc.", "Localize o app travado na lista.", "Clique com o botão direito e escolha Finalizar tarefa."]
   },
   {
-    "data": "2029-06-28",
+    "data": "2029-02-22",
     "titulo": "Crie uma pasta para notas fiscais de hardware",
     "texto": "Facilita acionar garantia de peças.",
     "passos": ["Crie Garantias_2029.", "Salve notas fiscais em PDF.", "Anote número de série de cada peça."]
   },
   {
-    "data": "2029-07-05",
+    "data": "2029-02-23",
     "titulo": "Ative a proteção contra alterações não autorizadas em pastas",
     "texto": "Acesso controlado a pastas bloqueia ransomware.",
     "passos": ["Abra Segurança do Windows, Proteção contra vírus.", "Gerencie a proteção contra ransomware.", "Ative o Acesso controlado a pastas e adicione exceções."]
   },
   {
-    "data": "2029-07-12",
+    "data": "2029-02-24",
     "titulo": "Verifique se há atualizações pendentes no Microsoft Store",
     "texto": "Apps da Store também recebem correções de segurança.",
     "passos": ["Abra o Microsoft Store.", "Clique em Biblioteca, Obter atualizações.", "Instale e reinicie os apps atualizados."]
   },
   {
-    "data": "2029-07-19",
+    "data": "2029-02-25",
     "titulo": "Configure o teclado para evitar acentuação errada",
     "texto": "Layout errado atrapalha escrita e senhas.",
     "passos": ["Abra Configurações, Hora e idioma, Idioma e região.", "Confira o layout do teclado ativo.", "Remova layouts que você não usa."]
   },
   {
-    "data": "2029-07-26",
+    "data": "2029-02-26",
     "titulo": "Faça uma cópia de segurança da pasta de drivers",
     "texto": "Ajuda a reinstalar tudo após formatação.",
     "passos": ["Copie a pasta Drivers_2028 para um HD externo.", "Baixe novamente apenas os drivers mais recentes.", "Anote os modelos de cada dispositivo."]
   },
   {
-    "data": "2029-08-02",
+    "data": "2029-02-27",
     "titulo": "Use o recurso de restauração de sistema após atualização",
     "texto": "Volta o sistema a um estado anterior sem perder arquivos.",
     "passos": ["Pesquise por Restauração do Sistema.", "Escolha o ponto de restauração anterior.", "Confirme e aguarde a reinicialização."]
   },
   {
-    "data": "2029-08-09",
+    "data": "2029-02-28",
     "titulo": "Revise os apps que têm acesso à sua conta Microsoft",
     "texto": "Apps antigos podem manter acesso mesmo sem uso.",
     "passos": ["Acesse account.microsoft.com, Privacidade.", "Veja apps e serviços com acesso.", "Remova os que você não usa mais."]
   },
   {
-    "data": "2029-08-16",
+    "data": "2029-03-01",
     "titulo": "Ative o bloqueio de instalação de apps fora da Store",
     "texto": "Reduz risco de instalar programas suspeitos por engano.",
     "passos": ["Abra Configurações, Aplicativos, Configurações avançadas.", "Escolha onde instalar apps: apenas Microsoft Store ou avisar.", "Mude quando precisar instalar algo externo."]
   },
   {
-    "data": "2029-08-23",
+    "data": "2029-03-02",
     "titulo": "Limpe a pasta de pré-carregamento do Windows",
     "texto": "Arquivos antigos ocupam espaço e não são mais usados.",
     "passos": ["Abra o Explorador e digite C:\\Windows\\Prefetch.", "Selecione os arquivos antigos.", "Apague com cuidado e reinicie."]
   },
   {
-    "data": "2029-08-30",
+    "data": "2029-03-03",
     "titulo": "Configure o bloqueio de tela com foto e informações úteis",
     "texto": "Facilita contato se o notebook for perdido.",
     "passos": ["Abra Configurações, Personalização, Tela de bloqueio.", "Ative informações de contato na tela.", "Adicione telefone ou e-mail de contato."]
   },
   {
-    "data": "2029-09-06",
+    "data": "2029-03-04",
     "titulo": "Faça uma varredura de rede em busca de dispositivos desconhecidos",
     "texto": "Ajuda a detectar invasores no Wi-Fi.",
     "passos": ["Acesse o painel do roteador.", "Veja a lista de dispositivos conectados.", "Remova ou bloqueie o que não reconhece."]
   },
   {
-    "data": "2029-09-13",
+    "data": "2029-03-05",
     "titulo": "Ative o modo de alta precisão do mouse para jogos",
     "texto": "Movimento mais consistente em jogos e edição.",
     "passos": ["Abra Configurações, Dispositivos, Mouse.", "Ative Aumentar a precisão do ponteiro conforme necessário.", "Teste em jogos antes de manter."]
   },
   {
-    "data": "2029-09-20",
+    "data": "2029-03-06",
     "titulo": "Crie uma pasta de capturas de tela organizadas por mês",
     "texto": "Facilita achar imagens antigas depois.",
     "passos": ["Crie Capturas_2029.", "Crie subpastas 01, 02, 03...", "Configure o destino das capturas para essa pasta."]
   },
   {
-    "data": "2029-09-27",
+    "data": "2029-03-07",
     "titulo": "Verifique se o Windows está usando o driver de vídeo correto",
     "texto": "Driver genérico causa lentidão em vídeos e jogos.",
     "passos": ["Abra o Gerenciador de Dispositivos.", "Expanda Adaptadores de vídeo.", "Atualize pelo site do fabricante da placa."]
   },
   {
-    "data": "2029-10-04",
+    "data": "2029-03-08",
     "titulo": "Monte uma lista de verificação para viagens com notebook",
     "texto": "Evita esquecer cabos e adaptadores.",
     "passos": ["Liste carregador, mouse, adaptador e pen drive.", "Salve a lista na nuvem.", "Confira antes de sair."]
   },
   {
-    "data": "2029-10-11",
+    "data": "2029-03-09",
     "titulo": "Use o recurso de cópia de segurança do navegador",
     "texto": "Exporta favoritos e senhas para outro PC.",
     "passos": ["Abra as configurações do navegador.", "Procure Exportar favoritos e senhas.", "Salve em local seguro e apague depois de usar."]
