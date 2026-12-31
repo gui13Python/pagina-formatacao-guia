@@ -49,7 +49,7 @@
     <main class="main-content">
         <div class="container dicas">
             <h1>Dicas de Windows</h1>
-            <p>Uma dica nova toda semana, para cuidar do seu PC depois da formatação.</p>
+            <p>Uma dica nova por dia, para cuidar do seu PC depois da formatação.</p>
             <div id="lista"><p>Carregando as dicas…</p></div>
             <div class="ad-container">
                 <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7348272036985298" data-ad-slot="3068825197" data-ad-format="auto" data-full-width-responsive="true"></ins>
@@ -75,25 +75,13 @@
             return el;
         };
 
-        const hojeISO = () => new Date().toLocaleDateString('sv-SE');
-
-        // Bloco de dicas liberadas por dia
-        const BLOCO = 100;
-
-        function calcularLimite(dicas) {
-            const hoje = hojeISO();
-            const ordenadas = [...dicas].sort((a, b) => a.data.localeCompare(b.data));
-            const primeira = ordenadas[0]?.data;
-            if (!primeira) return 0;
-
-            const d1 = new Date(primeira + 'T00:00:00');
-            const d2 = new Date(hoje + 'T00:00:00');
-            const diasPassados = Math.max(0, Math.floor((d2 - d1) / 86400000));
-
-            const passadas = ordenadas.filter(d => d.data <= hoje).length;
-            const futurasLiberadas = (diasPassados + 1) * BLOCO;
-
-            return Math.min(ordenadas.length, passadas + futurasLiberadas);
+        // Retorna o índice da dica do dia (0..n-1), ciclando pelo array
+        function indiceDoDia(total) {
+            const agora = new Date();
+            // Dias desde 1º de janeiro de 2000 (base fixa para não depender do ano)
+            const base = new Date(2000, 0, 1);
+            const dias = Math.floor((agora - base) / 86400000);
+            return ((dias % total) + total) % total;
         }
 
         function montarArtigo(d, { destaque = false, selo = '' } = {}) {
@@ -123,36 +111,15 @@
                 return;
             }
 
-            const hoje = hojeISO();
-            const ordenadas = [...dicas].sort((a, b) => b.data.localeCompare(a.data));
-
-            const limite = calcularLimite(dicas);
-            const visiveis = ordenadas.slice(0, limite);
-
-            const doDia = visiveis.find(d => d.data === hoje);
-
-            let destaque, selo;
-            if (doDia) {
-                destaque = doDia;
-                selo = 'Dica de hoje';
-            } else {
-                const passadas = visiveis.filter(d => d.data < hoje);
-                if (passadas.length) {
-                    destaque = passadas[0];
-                    selo = 'Última dica publicada';
-                } else {
-                    destaque = visiveis[visiveis.length - 1];
-                    selo = 'Próxima dica';
-                }
-            }
-
-            const restantes = visiveis.filter(d => d !== destaque);
+            const indice = indiceDoDia(dicas.length);
+            const destaque = dicas[indice];
+            const outras = dicas.filter((_, i) => i !== indice);
 
             const fragmento = document.createDocumentFragment();
-            fragmento.append(montarArtigo(destaque, { destaque: true, selo }));
+            fragmento.append(montarArtigo(destaque, { destaque: true, selo: 'Dica de hoje' }));
 
-            if (restantes.length) {
-                const botao = criar('button', `Ver ${restantes.length} dicas`);
+            if (outras.length) {
+                const botao = criar('button', `Ver outras ${outras.length} dicas`);
                 botao.className = 'btn-ver-mais';
                 botao.type = 'button';
 
@@ -163,12 +130,12 @@
                 const titulo = criar('h2', 'Outras dicas');
                 titulo.className = 'titulo-anteriores';
                 containerOutras.append(titulo);
-                restantes.forEach(d => containerOutras.append(montarArtigo(d)));
+                outras.forEach(d => containerOutras.append(montarArtigo(d)));
 
                 botao.addEventListener('click', () => {
                     containerOutras.hidden = !containerOutras.hidden;
                     botao.textContent = containerOutras.hidden
-                        ? `Ver ${restantes.length} dicas`
+                        ? `Ver outras ${outras.length} dicas`
                         : 'Esconder dicas';
                 });
 
@@ -188,20 +155,21 @@
                 lista.textContent = 'Não foi possível carregar as dicas. Atualize a página.';
             });
 
-        let dataAtual = hojeISO();
+        // Se o dia virar com a aba aberta, atualiza a dica automaticamente
+        let diaAtual = new Date().toDateString();
         setInterval(() => {
-            const agora = hojeISO();
-            if (agora !== dataAtual && dicasCache) {
-                dataAtual = agora;
+            const agora = new Date().toDateString();
+            if (agora !== diaAtual && dicasCache) {
+                diaAtual = agora;
                 renderizar(dicasCache);
             }
         }, 60 * 1000);
 
         document.addEventListener('visibilitychange', () => {
             if (!document.hidden && dicasCache) {
-                const agora = hojeISO();
-                if (agora !== dataAtual) {
-                    dataAtual = agora;
+                const agora = new Date().toDateString();
+                if (agora !== diaAtual) {
+                    diaAtual = agora;
                     renderizar(dicasCache);
                 }
             }
