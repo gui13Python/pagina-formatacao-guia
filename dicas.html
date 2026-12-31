@@ -78,14 +78,15 @@
 
         const formatarData = (iso) => iso.split('-').reverse().join('/');
 
-        function montarArtigo(d, { destaque = false } = {}) {
+        function montarArtigo(d, { destaque = false, selo = 'Dica de hoje' } = {}) {
             const artigo = criar('article');
             artigo.className = 'content-section' + (destaque ? ' dica-hoje' : ' dica-anterior');
             artigo.id = 'dica-' + d.data;
 
             if (destaque) {
-                artigo.append(criar('span', 'Dica de hoje'));
-                artigo.lastChild.className = 'badge-hoje';
+                const badge = criar('span', selo);
+                badge.className = 'badge-hoje';
+                artigo.append(badge);
             }
 
             const data = criar('time', formatarData(d.data));
@@ -104,35 +105,47 @@
         }
 
         function renderizar(dicas) {
-            const hoje = hojeISO();
-
-            // Todas as dicas com a data de hoje (normalmente uma)
-            const doDia = dicas.filter(d => d.data === hoje);
-            // Dicas já publicadas, anteriores a hoje
-            const anteriores = dicas
-                .filter(d => d.data < hoje)
-                .sort((a, b) => b.data.localeCompare(a.data));
-
-            const fragmento = document.createDocumentFragment();
-
-            if (doDia.length) {
-                doDia.forEach(d => fragmento.append(montarArtigo(d, { destaque: true })));
-            } else {
-                const aviso = criar('p', 'Ainda não há dica para hoje. Volte em breve.');
-                aviso.className = 'dica-hoje';
-                fragmento.append(aviso);
+            if (!dicas || !dicas.length) {
+                lista.textContent = 'Nenhuma dica cadastrada ainda.';
+                return;
             }
 
+            const hoje = hojeISO();
+
+            // Ordena da data mais recente para a mais antiga
+            const ordenadas = [...dicas].sort((a, b) => b.data.localeCompare(a.data));
+
+            // 1) Dica exata de hoje
+            const doDia = ordenadas.find(d => d.data === hoje);
+
+            // 2) Última publicada (data < hoje)
+            // 3) Próxima futura (menor data > hoje)
+            let destaque, selo;
+
+            if (doDia) {
+                destaque = doDia;
+                selo = 'Dica de hoje';
+            } else {
+                const passadas = ordenadas.filter(d => d.data < hoje);
+                if (passadas.length) {
+                    destaque = passadas[0];
+                    selo = 'Última dica publicada';
+                } else {
+                    destaque = ordenadas[ordenadas.length - 1];
+                    selo = 'Próxima dica';
+                }
+            }
+
+            const anteriores = ordenadas.filter(d => d !== destaque);
+
+            const fragmento = document.createDocumentFragment();
+            fragmento.append(montarArtigo(destaque, { destaque: true, selo }));
+
             if (anteriores.length) {
-                const titulo = criar('h2', 'Dicas anteriores');
+                const titulo = criar('h2', 'Outras dicas');
                 titulo.className = 'titulo-anteriores';
                 fragmento.append(titulo);
                 anteriores.forEach(d => fragmento.append(montarArtigo(d)));
-            }
-
-            if (!doDia.length && !anteriores.length) {
-                lista.textContent = 'A primeira dica sai em breve.';
-                return;
             }
 
             lista.replaceChildren(fragmento);
