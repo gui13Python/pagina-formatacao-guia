@@ -1,0 +1,26 @@
+[
+  {
+    "data": "2026-12-31",
+    "titulo": "Acelere a inicialização do Windows",
+    "texto": "Programas que abrem junto com o sistema deixam o PC lento para ligar.",
+    "passos": ["Aperte Ctrl + Shift + Esc.", "Abra Aplicativos de inicialização (no Windows 10, a aba Inicializar).", "Desative o que você não precisa logo ao ligar. Mantenha o antivírus."]
+  },
+  {
+    "data": "2027-01-07",
+    "titulo": "Crie um ponto de restauração",
+    "texto": "Faça isso antes de instalar drivers: se algo der errado, dá para voltar atrás.",
+    "passos": ["Pesquise no menu Iniciar por Criar um ponto de restauração.", "Selecione o disco C:, clique em Configurar e ative a proteção.", "Clique em Criar e dê um nome ao ponto."]
+  },
+  {
+    "data": "2027-01-14",
+    "titulo": "Libere espaço sem instalar programas",
+    "texto": "O próprio Windows remove arquivos temporários.",
+    "passos": ["Abra Configurações, Sistema, Armazenamento.", "Ative o Sensor de Armazenamento.", "Revise os arquivos temporários e a pasta Downloads antes de apagar."]
+  },
+  {
+    "data": "2027-01-21",
+    "titulo": "O que salvar antes de formatar",
+    "texto": "Além de fotos e documentos, há itens que muita gente esquece.",
+    "passos": ["Confira se os favoritos e senhas do navegador estão sincronizados.", "Copie a Área de Trabalho e a pasta Downloads.", "Anote as licenças dos programas pagos."]
+  }
+]
