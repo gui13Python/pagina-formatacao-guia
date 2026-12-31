@@ -1,26 +1,632 @@
 [
   {
-    "data": "2026-12-31",
-    "titulo": "Acelere a inicialização do Windows",
-    "texto": "Programas que abrem junto com o sistema deixam o PC lento para ligar.",
-    "passos": ["Aperte Ctrl + Shift + Esc.", "Abra Aplicativos de inicialização (no Windows 10, a aba Inicializar).", "Desative o que você não precisa logo ao ligar. Mantenha o antivírus."]
+    "data": "2027-01-28",
+    "titulo": "Teste a restauração do sistema",
+    "texto": "Ponto de restauração não testado é ponto perdido.",
+    "passos": ["Abra a busca e digite Criar um ponto de restauração.", "Clique em Restaurar e confira se o assistente abre normalmente.", "Cancele antes de confirmar para não alterar nada."]
   },
   {
-    "data": "2027-01-07",
-    "titulo": "Crie um ponto de restauração",
-    "texto": "Faça isso antes de instalar drivers: se algo der errado, dá para voltar atrás.",
-    "passos": ["Pesquise no menu Iniciar por Criar um ponto de restauração.", "Selecione o disco C:, clique em Configurar e ative a proteção.", "Clique em Criar e dê um nome ao ponto."]
+    "data": "2027-02-04",
+    "titulo": "Atualize o Windows toda semana",
+    "texto": "Falhas de segurança são corrigidas nas atualizações.",
+    "passos": ["Abra Configurações, Windows Update.", "Clique em Verificar atualizações.", "Reinicie o PC quando o sistema pedir."]
   },
   {
-    "data": "2027-01-14",
-    "titulo": "Libere espaço sem instalar programas",
-    "texto": "O próprio Windows remove arquivos temporários.",
-    "passos": ["Abra Configurações, Sistema, Armazenamento.", "Ative o Sensor de Armazenamento.", "Revise os arquivos temporários e a pasta Downloads antes de apagar."]
+    "data": "2027-02-11",
+    "titulo": "Ative o bloqueio automático de tela",
+    "texto": "Evita que alguém use seu PC enquanto você se ausenta.",
+    "passos": ["Abra Configurações, Contas, Opções de entrada.", "Ative Exigir entrada quando o PC sai da suspensão.", "Defina tempo curto em Configurações, Sistema, Energia."]
   },
   {
-    "data": "2027-01-21",
-    "titulo": "O que salvar antes de formatar",
-    "texto": "Além de fotos e documentos, há itens que muita gente esquece.",
-    "passos": ["Confira se os favoritos e senhas do navegador estão sincronizados.", "Copie a Área de Trabalho e a pasta Downloads.", "Anote as licenças dos programas pagos."]
+    "data": "2027-02-18",
+    "titulo": "Crie uma senha forte e fácil de lembrar",
+    "texto": "Senhas curtas são quebradas em segundos.",
+    "passos": ["Use uma frase longa com números e símbolos.", "Evite nome de filho, data de nascimento e sequências.", "Ative a autenticação em dois fatores nas contas importantes."]
+  },
+  {
+    "data": "2027-02-25",
+    "titulo": "Faça backup da pasta Documentos",
+    "texto": "Documentos são os arquivos mais difíceis de recuperar.",
+    "passos": ["Copie Documentos para um HD externo ou nuvem.", "Confira se os arquivos abrem no destino.", "Repita a cópia uma vez por mês."]
+  },
+  {
+    "data": "2027-03-04",
+    "titulo": "Desative programas desconhecidos na inicialização",
+    "texto": "Muita coisa abre junto com o Windows sem necessidade.",
+    "passos": ["Aperte Ctrl + Shift + Esc e abra Aplicativos de inicialização.", "Pesquise o nome de cada item duvidoso.", "Desative apenas os que você reconhece como desnecessários."]
+  },
+  {
+    "data": "2027-03-11",
+    "titulo": "Limpe o teclado e o mouse",
+    "texto": "Sujeira causa teclas travando e cliques falsos.",
+    "passos": ["Desligue o PC antes de limpar.", "Use pincel macio e pano levemente úmido.", "Evite álcool em excesso em teclados com pintura."]
+  },
+  {
+    "data": "2027-03-18",
+    "titulo": "Crie atalhos para pastas que você usa sempre",
+    "texto": "Economiza cliques no dia a dia.",
+    "passos": ["Clique com o botão direito na pasta e escolha Fixar no Acesso Rápido.", "Use o atalho Ctrl + Shift + N para criar pastas novas.", "Arraste itens frequentes para a barra de tarefas."]
+  },
+  {
+    "data": "2027-03-25",
+    "titulo": "Ative o histórico de arquivos do Windows",
+    "texto": "Guarda cópias automáticas das suas pastas pessoais.",
+    "passos": ["Abra Configurações, Atualização e Segurança, Backup.", "Conecte um HD externo.", "Ative o Histórico de Arquivos e confira as pastas incluídas."]
+  },
+  {
+    "data": "2027-04-01",
+    "titulo": "Desinstale programas que você não usa",
+    "texto": "Menos programas instalados, menos risco e mais espaço.",
+    "passos": ["Abra Configurações, Aplicativos, Aplicativos instalados.", "Ordene por data de instalação.", "Desinstale o que você não abriu nos últimos meses."]
+  },
+  {
+    "data": "2027-04-08",
+    "titulo": "Verifique a saúde do disco",
+    "texto": "Identifica falhas antes de perder arquivos.",
+    "passos": ["Abra o Explorador e clique com o botão direito em C:.", "Escolha Propriedades, Ferramentas, Verificar.", "Se aparecer erro, faça backup imediatamente."]
+  },
+  {
+    "data": "2027-04-15",
+    "titulo": "Ative o Modo Noturno",
+    "texto": "Reduz a luz azul e cansa menos a vista à noite.",
+    "passos": ["Abra Configurações, Sistema, Tela.", "Ative Modo noturno.", "Ajuste a intensidade e o horário automático."]
+  },
+  {
+    "data": "2027-04-22",
+    "titulo": "Use o Gerenciador de Tarefas para achar travamentos",
+    "texto": "Descubra qual programa está consumindo o PC.",
+    "passos": ["Aperte Ctrl + Shift + Esc.", "Ordene por CPU e por Memória.", "Pesquise os processos desconhecidos antes de encerrar."]
+  },
+  {
+    "data": "2027-04-29",
+    "titulo": "Crie uma conta de usuário padrão para uso diário",
+    "texto": "Conta administradora só deve ser usada para instalar coisas.",
+    "passos": ["Abra Configurações, Contas, Família e outros usuários.", "Crie um usuário padrão.", "Use a conta administradora apenas quando necessário."]
+  },
+  {
+    "data": "2027-05-06",
+    "titulo": "Configure o OneDrive para sincronizar só o essencial",
+    "texto": "Evita encher o disco e a nuvem sem necessidade.",
+    "passos": ["Clique no ícone do OneDrive na barra de tarefas.", "Abra Configurações e escolha as pastas.", "Desative a sincronização de pastas grandes."]
+  },
+  {
+    "data": "2027-05-13",
+    "titulo": "Faça uma varredura de malware",
+    "texto": "O antivírus do Windows já resolve a maioria dos casos.",
+    "passos": ["Abra Segurança do Windows, Proteção contra vírus.", "Clique em Opções de verificação e escolha Verificação completa.", "Remova o que for detectado e reinicie."]
+  },
+  {
+    "data": "2027-05-20",
+    "titulo": "Desative o Bluetooth quando não estiver usando",
+    "texto": "Reduz consumo de bateria e superfície de ataque.",
+    "passos": ["Abra Configurações, Bluetooth e dispositivos.", "Desative o Bluetooth.", "Reative só quando for conectar algo."]
+  },
+  {
+    "data": "2027-05-27",
+    "titulo": "Renomeie seus arquivos com padrão",
+    "texto": "Facilita encontrar e ordenar depois.",
+    "passos": ["Use padrão tipo 2027-05-27_nota_fiscal.", "Evite acentos e espaços em arquivos importantes.", "Padronize pastas por ano e assunto."]
+  },
+  {
+    "data": "2027-06-03",
+    "titulo": "Use a Lixeira com cuidado",
+    "texto": "Arquivo apagado não é arquivo destruído.",
+    "passos": ["Confira o conteúdo antes de esvaziar a Lixeira.", "Restauração funciona até o limite de tamanho configurado.", "Aumente o espaço da Lixeira em Propriedades do disco."]
+  },
+  {
+    "data": "2027-06-10",
+    "titulo": "Atualize os drivers pelo site do fabricante",
+    "texto": "Drivers genéricos podem causar instabilidade.",
+    "passos": ["Identifique o modelo do PC ou placa.", "Baixe apenas no site oficial do fabricante.", "Crie um ponto de restauração antes de instalar."]
+  },
+  {
+    "data": "2027-06-17",
+    "titulo": "Crie uma pasta de quarentena para downloads",
+    "texto": "Separa o que ainda não foi verificado.",
+    "passos": ["Crie uma pasta Downloads_Novos.", "Mova tudo que baixar para lá.", "Só mova para a pasta definitiva depois de conferir."]
+  },
+  {
+    "data": "2027-06-24",
+    "titulo": "Ative o ClearType para textos mais nítidos",
+    "texto": "Melhora a leitura em telas comuns.",
+    "passos": ["Pesquise por Ajustar texto ClearType.", "Siga o assistente escolhendo o texto mais nítido.", "Finalize e compare a leitura."]
+  },
+  {
+    "data": "2027-07-01",
+    "titulo": "Anote as licenças dos programas pagos",
+    "texto": "Evita perder ativações ao formatar.",
+    "passos": ["Guarde chaves em um gerenciador de senhas.", "Anote o e-mail usado na compra.", "Salve as notas fiscais em pasta na nuvem."]
+  },
+  {
+    "data": "2027-07-08",
+    "titulo": "Use o Painel de Controle para ajustes antigos",
+    "texto": "Algumas configurações ainda só existem lá.",
+    "passos": ["Pesquise Painel de Controle no menu Iniciar.", "Use a busca interna para achar o item.", "Prefira Configurações quando a opção existir nos dois."]
+  },
+  {
+    "data": "2027-07-15",
+    "titulo": "Desative notificações desnecessárias",
+    "texto": "Menos interrupções, mais foco.",
+    "passos": ["Abra Configurações, Sistema, Notificações.", "Desative notificações de apps que não importam.", "Ative Assistente de Foco nos horários de trabalho."]
+  },
+  {
+    "data": "2027-07-22",
+    "titulo": "Verifique se o PC está usando SSD e não HD",
+    "texto": "Isso muda completamente a velocidade do sistema.",
+    "passos": ["Abra o Gerenciador de Tarefas, aba Desempenho.", "Veja o tipo de disco listado.", "Se for HD, planeje a troca por SSD."]
+  },
+  {
+    "data": "2027-07-29",
+    "titulo": "Crie um pen drive de recuperação",
+    "texto": "Ajuda quando o Windows não inicia.",
+    "passos": ["Pesquise por Criar uma unidade de recuperação.", "Conecte um pen drive vazio.", "Siga o assistente e guarde o pen drive."]
+  },
+  {
+    "data": "2027-08-05",
+    "titulo": "Mantenha o navegador atualizado",
+    "texto": "O navegador é a porta de entrada da maioria dos golpes.",
+    "passos": ["Abra o menu do navegador e escolha Sobre.", "Instale atualizações pendentes.", "Remova extensões que você não usa."]
+  },
+  {
+    "data": "2027-08-12",
+    "titulo": "Cuidado com pen drives desconhecidos",
+    "texto": "Pen drive achado pode conter malware.",
+    "passos": ["Não abra arquivos executáveis de pen drives desconhecidos.", "Desative a execução automática.", "Verifique com antivírus antes de copiar qualquer coisa."]
+  },
+  {
+    "data": "2027-08-19",
+    "titulo": "Organize a Área de Trabalho",
+    "texto": "Ícones demais atrapalham a produtividade.",
+    "passos": ["Crie pastas por tema na Área de Trabalho.", "Mova atalhos pouco usados para o menu Iniciar.", "Use a busca do Windows em vez de ícones."]
+  },
+  {
+    "data": "2027-08-26",
+    "titulo": "Ative o Sensor de Armazenamento",
+    "texto": "O Windows limpa arquivos temporários sozinho.",
+    "passos": ["Abra Configurações, Sistema, Armazenamento.", "Ative o Sensor de Armazenamento.", "Configure a frequência de limpeza."]
+  },
+  {
+    "data": "2027-09-02",
+    "titulo": "Faça uma lista de programas essenciais",
+    "texto": "Ajuda a reinstalar tudo rapidamente após formatação.",
+    "passos": ["Liste navegador, antivírus, Office, compactadores.", "Anote links oficiais de download.", "Salve a lista na nuvem."]
+  },
+  {
+    "data": "2027-09-09",
+    "titulo": "Use o recurso de Snip para capturas",
+    "texto": "Capturas rápidas ajudam em suporte e documentação.",
+    "passos": ["Aperte Win + Shift + S.", "Selecione a área desejada.", "Salve ou copie a imagem direto."]
+  },
+  {
+    "data": "2027-09-16",
+    "titulo": "Evite instalar programas de sites duvidosos",
+    "texto": "Muitos instaladores vêm com adware.",
+    "passos": ["Baixe sempre do site oficial.", "Desmarque barras de ferramentas e ofertas.", "Prefira instalação personalizada."]
+  },
+  {
+    "data": "2027-09-23",
+    "titulo": "Configure a sincronização de hora",
+    "texto": "Hora errada causa falhas em certificados e logins.",
+    "passos": ["Abra Configurações, Hora e idioma, Data e hora.", "Ative Definir hora automaticamente.", "Clique em Sincronizar agora."]
+  },
+  {
+    "data": "2027-09-30",
+    "titulo": "Revise as extensões do navegador",
+    "texto": "Extensões antigas podem causar lentidão e rastreamento.",
+    "passos": ["Abra a página de extensões do navegador.", "Remova o que não usa.", "Verifique permissões das que ficaram."]
+  },
+  {
+    "data": "2027-10-07",
+    "titulo": "Crie uma pasta para arquivos temporários de trabalho",
+    "texto": "Evita misturar rascunhos com arquivos finais.",
+    "passos": ["Crie a pasta Temporarios_2027.", "Mova rascunhos para lá.", "Limpe a pasta no fim de cada mês."]
+  },
+  {
+    "data": "2027-10-14",
+    "titulo": "Use o Gerenciador de Dispositivos para achar problemas",
+    "texto": "Ícones amarelos indicam driver com defeito.",
+    "passos": ["Pesquise por Gerenciador de Dispositivos.", "Procure ícones de alerta.", "Atualize ou reinstale o driver problemático."]
+  },
+  {
+    "data": "2027-10-21",
+    "titulo": "Ative a Proteção contra ransomware",
+    "texto": "Bloqueia alterações suspeitas em pastas pessoais.",
+    "passos": ["Abra Segurança do Windows, Proteção contra vírus.", "Gerencie a proteção contra ransomware.", "Ative o Acesso controlado a pastas."]
+  },
+  {
+    "data": "2027-10-28",
+    "titulo": "Faça manutenção física no gabinete",
+    "texto": "Poeira causa superaquecimento.",
+    "passos": ["Desligue o PC e tire da tomada.", "Use ar comprimido nas ventoinhas.", "Limpe filtros e confira se as ventoinhas giram."]
+  },
+  {
+    "data": "2027-11-04",
+    "titulo": "Crie uma rotina de backup mensal",
+    "texto": "Backup só funciona se for rotina.",
+    "passos": ["Marque um dia fixo no mês.", "Copie Documentos, Área de Trabalho e Favoritos.", "Teste restaurar um arquivo aleatório."]
+  },
+  {
+    "data": "2027-11-11",
+    "titulo": "Desative o autoplay de mídias",
+    "texto": "Evita execução automática de conteúdo suspeito.",
+    "passos": ["Abra Configurações, Bluetooth e dispositivos, Reprodução automática.", "Desative para todos os dispositivos.", "Ative só quando precisar."]
+  },
+  {
+    "data": "2027-11-18",
+    "titulo": "Anote o modelo do seu PC e placa-mãe",
+    "texto": "Facilita baixar drivers e pedir suporte.",
+    "passos": ["Pesquise por Informações do Sistema.", "Anote modelo e fabricante.", "Salve a informação em arquivo na nuvem."]
+  },
+  {
+    "data": "2027-11-25",
+    "titulo": "Use senhas diferentes para cada site",
+    "texto": "Se um site vazar, os outros continuam seguros.",
+    "passos": ["Instale um gerenciador de senhas confiável.", "Gere senhas longas e únicas.", "Ative 2FA onde possível."]
+  },
+  {
+    "data": "2027-12-02",
+    "titulo": "Limpe arquivos temporários manualmente",
+    "texto": "Ajuda quando o disco está quase cheio.",
+    "passos": ["Aperte Win + R e digite %temp%.", "Selecione tudo e apague o que não estiver em uso.", "Repita em C:\\Windows\\Temp."]
+  },
+  {
+    "data": "2027-12-09",
+    "titulo": "Configure o plano de energia correto",
+    "texto": "Desempenho e bateria dependem disso.",
+    "passos": ["Abra Configurações, Sistema, Energia.", "Escolha Equilibrado em desktops e Melhor autonomia em notebooks.", "Ajuste o tempo de suspensão."]
+  },
+  {
+    "data": "2027-12-16",
+    "titulo": "Revise os aplicativos com acesso à localização",
+    "texto": "Privacidade começa por permissões básicas.",
+    "passos": ["Abra Configurações, Privacidade, Localização.", "Desative apps que não precisam.", "Revise também câmera e microfone."]
+  },
+  {
+    "data": "2027-12-23",
+    "titulo": "Faça uma limpeza de contatos e favoritos",
+    "texto": "Favoritos antigos atrapalham a busca.",
+    "passos": ["Abra os favoritos do navegador.", "Remova links quebrados e duplicados.", "Organize em pastas por tema."]
+  },
+  {
+    "data": "2027-12-30",
+    "titulo": "Planeje a manutenção do próximo ano",
+    "texto": "Um calendário simples evita esquecimentos.",
+    "passos": ["Anote datas de backup e atualização.", "Marque limpeza física a cada três meses.", "Revise licenças e senhas uma vez por ano."]
+  },
+  {
+    "data": "2028-01-06",
+    "titulo": "Teste o modo de segurança do Windows",
+    "texto": "Útil para diagnosticar problemas de inicialização.",
+    "passos": ["Abra Configurações, Sistema, Recuperação.", "Clique em Reiniciar agora em Inicialização avançada.", "Escolha Solução de problemas, Opções avançadas, Configurações de Inicialização."]
+  },
+  {
+    "data": "2028-01-13",
+    "titulo": "Crie atalhos de teclado personalizados",
+    "texto": "Acelera tarefas repetitivas.",
+    "passos": ["Clique com o botão direito no atalho e escolha Propriedades.", "Defina uma tecla de atalho.", "Teste e ajuste se conflitar com outro atalho."]
+  },
+  {
+    "data": "2028-01-20",
+    "titulo": "Use o Verificador de Sistema (SFC)",
+    "texto": "Corrige arquivos do Windows corrompidos.",
+    "passos": ["Abra o Prompt de Comando como administrador.", "Digite sfc /scannow e pressione Enter.", "Aguarde e reinicie ao final."]
+  },
+  {
+    "data": "2028-01-27",
+    "titulo": "Rode o DISM para reparar a imagem do Windows",
+    "texto": "Complementa o SFC em casos mais graves.",
+    "passos": ["Abra o Prompt de Comando como administrador.", "Digite DISM /Online /Cleanup-Image /RestoreHealth.", "Aguarde e reinicie."]
+  },
+  {
+    "data": "2028-02-03",
+    "titulo": "Crie uma pasta de atalhos para o trabalho",
+    "texto": "Concentra o que você usa todos os dias.",
+    "passos": ["Crie uma pasta Atalhos_Trabalho.", "Coloque atalhos dos programas e pastas.", "Fixe a pasta na barra de tarefas."]
+  },
+  {
+    "data": "2028-02-10",
+    "titulo": "Desative a aceleração de hardware se houver travamentos",
+    "texto": "Alguns drivers causam tela preta e travamentos.",
+    "passos": ["Abra as configurações do navegador.", "Procure aceleração de hardware.", "Desative e teste por alguns dias."]
+  },
+  {
+    "data": "2028-02-17",
+    "titulo": "Verifique o uso de memória RAM",
+    "texto": "Pouca RAM livre indica necessidade de upgrade ou limpeza de processos.",
+    "passos": ["Abra o Gerenciador de Tarefas, aba Desempenho.", "Veja a memória em uso.", "Feche apps que consomem mais."]
+  },
+  {
+    "data": "2028-02-24",
+    "titulo": "Crie uma pasta para recibos e notas fiscais",
+    "texto": "Facilita a declaração de imposto e garantias.",
+    "passos": ["Crie Notas_Fiscais_2028.", "Salve PDFs com data no nome.", "Guarde cópia na nuvem."]
+  },
+  {
+    "data": "2028-03-02",
+    "titulo": "Ative o bloqueio de pop-ups do navegador",
+    "texto": "Reduz anúncios e tentativas de golpe.",
+    "passos": ["Abra as configurações do navegador.", "Procure Pop-ups e redirecionamentos.", "Ative o bloqueio."]
+  },
+  {
+    "data": "2028-03-09",
+    "titulo": "Use o recurso de áreas de trabalho virtuais",
+    "texto": "Separa trabalho e lazer na mesma máquina.",
+    "passos": ["Aperte Win + Tab.", "Crie uma nova área de trabalho.", "Mova janelas entre elas conforme o uso."]
+  },
+  {
+    "data": "2028-03-16",
+    "titulo": "Confira se o antivírus está ativo",
+    "texto": "Às vezes outro programa desativa a proteção.",
+    "passos": ["Abra Segurança do Windows.", "Veja se a proteção contra vírus está ativa.", "Reative se estiver desligada."]
+  },
+  {
+    "data": "2028-03-23",
+    "titulo": "Faça uma limpeza nos arquivos de inicialização antigos",
+    "texto": "Atualizações grandes deixam arquivos antigos ocupando espaço.",
+    "passos": ["Abra Configurações, Sistema, Armazenamento.", "Clique em Arquivos temporários.", "Marque atualizações antigas e limpe."]
+  },
+  {
+    "data": "2028-03-30",
+    "titulo": "Crie uma senha de BIOS se o PC for compartilhado",
+    "texto": "Impede alterações indevidas na configuração.",
+    "passos": ["Reinicie e entre na BIOS.", "Procure a opção de senha de administrador.", "Anote a senha em local seguro."]
+  },
+  {
+    "data": "2028-04-06",
+    "titulo": "Configure o Windows para abrir o Explorador em Este Computador",
+    "texto": "Agiliza o acesso às pastas.",
+    "passos": ["Abra o Explorador de Arquivos.", "Clique em Opções, aba Geral.", "Escolha Este Computador como padrão."]
+  },
+  {
+    "data": "2028-04-13",
+    "titulo": "Revise os programas que iniciam com o navegador",
+    "texto": "Muitos reinstalam barras e extensões.",
+    "passos": ["Abra as configurações do navegador.", "Procure Inicialização ou Ao abrir.", "Remova páginas e extensões indesejadas."]
+  },
+  {
+    "data": "2028-04-20",
+    "titulo": "Use o Windows Defender Offline",
+    "texto": "Remove ameaças persistentes que não saem com o PC ligado.",
+    "passos": ["Abra Segurança do Windows, Proteção contra vírus.", "Clique em Opções de verificação.", "Escolha Verificação do Microsoft Defender Offline."]
+  },
+  {
+    "data": "2028-04-27",
+    "titulo": "Anote os dados da sua internet",
+    "texto": "Facilita configurar o PC em uma rede nova.",
+    "passos": ["Anote nome da rede e senha.", "Guarde o login do roteador.", "Salve em gerenciador de senhas."]
+  },
+  {
+    "data": "2028-05-04",
+    "titulo": "Crie uma pasta de projetos com subpastas padrão",
+    "texto": "Padronização economiza tempo.",
+    "passos": ["Crie a pasta do projeto.", "Crie subpastas Documentos, Imagens, Backup.", "Use o mesmo padrão em todos os projetos."]
+  },
+  {
+    "data": "2028-05-11",
+    "titulo": "Desative serviços que você não usa",
+    "texto": "Alguns serviços consomem recursos sem necessidade.",
+    "passos": ["Pesquise por Serviços.", "Pesquise o nome antes de desativar.", "Anote o que alterou para poder reverter."]
+  },
+  {
+    "data": "2028-05-18",
+    "titulo": "Teste a velocidade da sua internet",
+    "texto": "Ajuda a identificar problemas de conexão.",
+    "passos": ["Use um teste de velocidade confiável.", "Teste com cabo e com Wi-Fi.", "Compare os resultados."]
+  },
+  {
+    "data": "2028-05-25",
+    "titulo": "Atualize o firmware do roteador",
+    "texto": "Corrige falhas de segurança da rede.",
+    "passos": ["Entre no painel do roteador.", "Procure Atualização de firmware.", "Baixe apenas do site do fabricante."]
+  },
+  {
+    "data": "2028-06-01",
+    "titulo": "Use o recurso de restaurar arquivos anteriores",
+    "texto": "Recupera versões antigas de documentos.",
+    "passos": ["Clique com o botão direito no arquivo.", "Escolha Propriedades, Versões anteriores.", "Restaure a versão desejada."]
+  },
+  {
+    "data": "2028-06-08",
+    "titulo": "Crie uma pasta para drivers baixados",
+    "texto": "Facilita reinstalar tudo depois.",
+    "passos": ["Crie Drivers_2028.", "Salve os instaladores baixados.", "Anote o modelo de cada driver."]
+  },
+  {
+    "data": "2028-06-15",
+    "titulo": "Desative a hibernação se não usar",
+    "texto": "Libera espaço equivalente à memória RAM.",
+    "passos": ["Abra o Prompt de Comando como administrador.", "Digite powercfg /h off.", "Reative com powercfg /h on se precisar."]
+  },
+  {
+    "data": "2028-06-22",
+    "titulo": "Revise as permissões de pastas compartilhadas",
+    "texto": "Evita expor arquivos na rede local.",
+    "passos": ["Clique com o botão direito na pasta, Propriedades.", "Abra a aba Compartilhamento.", "Remova usuários que não precisam de acesso."]
+  },
+  {
+    "data": "2028-06-29",
+    "titulo": "Use o modo Escuro para economizar bateria",
+    "texto": "Em telas OLED, o ganho é maior.",
+    "passos": ["Abra Configurações, Personalização, Cores.", "Escolha Modo escuro.", "Ajuste o contraste se necessário."]
+  },
+  {
+    "data": "2028-07-06",
+    "titulo": "Crie uma lista de senhas de recuperação",
+    "texto": "Contas bloqueadas podem exigir códigos antigos.",
+    "passos": ["Guarde códigos de recuperação em local seguro.", "Não salve junto com a senha principal.", "Atualize quando trocar de conta."]
+  },
+  {
+    "data": "2028-07-13",
+    "titulo": "Verifique se há atualizações de BIOS",
+    "texto": "Corrige falhas de segurança e compatibilidade.",
+    "passos": ["Identifique o modelo exato do PC.", "Baixe apenas do site do fabricante.", "Siga as instruções com o PC na tomada."]
+  },
+  {
+    "data": "2028-07-20",
+    "titulo": "Organize os arquivos por ano",
+    "texto": "Facilita encontrar e arquivar.",
+    "passos": ["Crie pastas 2026, 2027, 2028.", "Mova documentos para o ano correspondente.", "Arquive anos antigos em HD externo."]
+  },
+  {
+    "data": "2028-07-27",
+    "titulo": "Use o recurso de Fixar no Início",
+    "texto": "Deixa os programas mais usados à mão.",
+    "passos": ["Clique com o botão direito no app.", "Escolha Fixar no Início.", "Organize os blocos por grupo."]
+  },
+  {
+    "data": "2028-08-03",
+    "titulo": "Faça uma varredura de disco em busca de erros",
+    "texto": "Identifica setores defeituosos.",
+    "passos": ["Abra o Prompt de Comando como administrador.", "Digite chkdsk C: /f.", "Aceite reiniciar para concluir."]
+  },
+  {
+    "data": "2028-08-10",
+    "titulo": "Desative a sincronização de favoritos se usar PC compartilhado",
+    "texto": "Evita misturar contas e dados.",
+    "passos": ["Abra as configurações do navegador.", "Procure Sincronização.", "Desative ou use perfil separado."]
+  },
+  {
+    "data": "2028-08-17",
+    "titulo": "Crie perfis separados no navegador",
+    "texto": "Separa trabalho, estudo e uso pessoal.",
+    "passos": ["Abra o gerenciador de perfis do navegador.", "Crie um perfil para cada uso.", "Fixe os perfis na barra de tarefas."]
+  },
+  {
+    "data": "2028-08-24",
+    "titulo": "Confira o espaço livre mínimo do disco C:",
+    "texto": "Disco cheio deixa o Windows lento.",
+    "passos": ["Abra Este Computador.", "Veja o espaço livre em C:.", "Mantenha pelo menos 10% livre."]
+  },
+  {
+    "data": "2028-08-31",
+    "titulo": "Use o recurso de copiar caminho do arquivo",
+    "texto": "Agiliza comandos e suporte.",
+    "passos": ["Segure Shift e clique com o botão direito no arquivo.", "Escolha Copiar como caminho.", "Cole onde precisar."]
+  },
+  {
+    "data": "2028-09-07",
+    "titulo": "Ative o histórico de área de transferência",
+    "texto": "Guarda os últimos itens copiados.",
+    "passos": ["Abra Configurações, Sistema, Área de Transferência.", "Ative Histórico da área de transferência.", "Use Win + V para acessar."]
+  },
+  {
+    "data": "2028-09-14",
+    "titulo": "Desative sugestões e anúncios do Windows",
+    "texto": "Reduz distrações e rastreamento.",
+    "passos": ["Abra Configurações, Privacidade, Geral.", "Desative opções de personalização e anúncios.", "Revise também Notificações."]
+  },
+  {
+    "data": "2028-09-21",
+    "titulo": "Crie uma pasta para arquivos de instalação",
+    "texto": "Facilita reinstalar programas sem baixar de novo.",
+    "passos": ["Crie Instaladores_2028.", "Salve os instaladores originais.", "Verifique a assinatura digital quando possível."]
+  },
+  {
+    "data": "2028-09-28",
+    "titulo": "Use o Gerenciador de Tarefas para ver a inicialização",
+    "texto": "Mostra o impacto de cada app na inicialização.",
+    "passos": ["Aperte Ctrl + Shift + Esc.", "Abra Aplicativos de inicialização.", "Desative os de impacto alto que não precisa."]
+  },
+  {
+    "data": "2028-10-05",
+    "titulo": "Anote a data da última formatação",
+    "texto": "Ajuda a planejar manutenções futuras.",
+    "passos": ["Crie um arquivo leia-me na pasta raiz.", "Anote data e versão do Windows.", "Atualize após cada formatação."]
+  },
+  {
+    "data": "2028-10-12",
+    "titulo": "Cuidado com links encurtados em mensagens",
+    "texto": "Podem esconder golpes.",
+    "passos": ["Não clique sem conferir o remetente.", "Passe o mouse para ver o destino.", "Desconfie de urgência excessiva."]
+  },
+  {
+    "data": "2028-10-19",
+    "titulo": "Use a lixeira para recuperar arquivos apagados por engano",
+    "texto": "Quase sempre dá para recuperar.",
+    "passos": ["Abra a Lixeira.", "Selecione o arquivo e clique em Restaurar.", "Confira o local original."]
+  },
+  {
+    "data": "2028-10-26",
+    "titulo": "Revise as permissões de câmera e microfone",
+    "texto": "Privacidade e segurança em chamadas.",
+    "passos": ["Abra Configurações, Privacidade.", "Revise Câmera e Microfone.", "Desative apps que não precisam."]
+  },
+  {
+    "data": "2028-11-02",
+    "titulo": "Faça uma limpeza nos ícones da barra de tarefas",
+    "texto": "Menos ícones, mais espaço e menos confusão.",
+    "passos": ["Clique com o botão direito na barra de tarefas.", "Abra Configurações da barra de tarefas.", "Desative ícones que não usa."]
+  },
+  {
+    "data": "2028-11-09",
+    "titulo": "Crie uma pasta para capturas de tela",
+    "texto": "Evita poluir a Área de Trabalho.",
+    "passos": ["Crie Capturas_2028.", "Configure o destino das capturas nas configurações do Windows.", "Limpe periodicamente."]
+  },
+  {
+    "data": "2028-11-16",
+    "titulo": "Use o recurso de restaurar sistema antes de grandes mudanças",
+    "texto": "Instalações e drivers podem dar problema.",
+    "passos": ["Crie um ponto de restauração.", "Dê um nome claro com data.", "Se algo falhar, restaure."]
+  },
+  {
+    "data": "2028-11-23",
+    "titulo": "Verifique se o Windows está ativado",
+    "texto": "Evita bloqueios e limitações.",
+    "passos": ["Abra Configurações, Sistema, Ativação.", "Confira o status.", "Se necessário, insira a chave original."]
+  },
+  {
+    "data": "2028-11-30",
+    "titulo": "Crie uma lista de contatos de suporte",
+    "texto": "Em caso de problema, você sabe para quem ligar.",
+    "passos": ["Anote suporte do fabricante e provedor.", "Guarde números em local acessível.", "Salve também na nuvem."]
+  },
+  {
+    "data": "2028-12-07",
+    "titulo": "Faça uma revisão anual de privacidade",
+    "texto": "Reveja permissões e dados compartilhados.",
+    "passos": ["Abra Configurações, Privacidade.", "Revise permissões de apps.", "Limpe histórico de atividades."]
+  },
+  {
+    "data": "2028-12-14",
+    "titulo": "Crie uma pasta para manuais e notas de suporte",
+    "texto": "Centraliza informações úteis.",
+    "passos": ["Crie Manuais.", "Salve PDFs de manuais e notas.", "Pesquise antes de abrir chamados."]
+  },
+  {
+    "data": "2028-12-21",
+    "titulo": "Teste um boot pelo pen drive de recuperação",
+    "texto": "Garante que ele funciona quando você precisar.",
+    "passos": ["Reinicie o PC e acesse o menu de boot.", "Escolha o pen drive.", "Confirme se o ambiente de recuperação abre."]
+  },
+  {
+    "data": "2028-12-28",
+    "titulo": "Monte um plano de manutenção para 2029",
+    "texto": "Planejamento evita esquecimentos.",
+    "passos": ["Liste backups, atualizações e limpeza física.", "Marque lembretes no calendário.", "Revise licenças e senhas."]
+  },
+  {
+    "data": "2029-01-04",
+    "titulo": "Faça uma limpeza de arquivos duplicados",
+    "texto": "Libera espaço e organiza o acervo.",
+    "passos": ["Use ferramenta confiável para achar duplicados.", "Confira antes de apagar.", "Mantenha apenas a versão mais recente."]
+  },
+  {
+    "data": "2029-01-11",
+    "titulo": "Crie atalhos para comandos frequentes",
+    "texto": "Acelera tarefas de suporte.",
+    "passos": ["Crie um arquivo .bat para comandos simples.", "Teste antes de usar.", "Fixe o atalho onde precisar."]
+  },
+  {
+    "data": "2029-01-18",
+    "titulo": "Revise as extensões de arquivo associadas",
+    "texto": "Evita abrir arquivo no programa errado.",
+    "passos": ["Clique com o botão direito no arquivo.", "Escolha Abrir com, Escolher outro aplicativo.", "Marque a opção de usar sempre."]
+  },
+  {
+    "data": "2029-01-25",
+    "titulo": "Faça uma cópia das chaves de recuperação",
+    "texto": "BitLocker e contas podem exigir.",
+    "passos": ["Abra sua conta Microsoft ou pasta de segurança.", "Salve as chaves em local offline.", "Não guarde no mesmo PC."]
   }
 ]
