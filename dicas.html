@@ -22,12 +22,14 @@
         .footer-bottom a { color: #fff; text-decoration: underline; }
         .dicas { max-width: 760px; margin: 0 auto; padding-top: 2rem; padding-bottom: 3rem; }
         .dicas .content-section { scroll-margin-top: 90px; }
-        .dicas time { display: block; opacity: .7; font-size: .9rem; }
         .dica-hoje { border: 2px solid #2563eb; border-radius: 12px; padding: 1.25rem 1.5rem; margin-bottom: 2rem; background: #f8fafc; }
         .dica-hoje h2 { margin-top: 0; }
         .badge-hoje { display: inline-block; background: #2563eb; color: #fff; font-size: .75rem; font-weight: 700; padding: .15rem .5rem; border-radius: 999px; margin-bottom: .5rem; letter-spacing: .03em; }
         .dica-anterior { border-bottom: 1px solid #e5e7eb; padding-bottom: 1.25rem; margin-bottom: 1.25rem; }
         .titulo-anteriores { margin-top: 2.5rem; font-size: 1.1rem; opacity: .8; }
+        .btn-ver-mais { display: inline-block; margin-top: 1rem; padding: .6rem 1rem; border: 1px solid #2563eb; background: #fff; color: #2563eb; border-radius: 8px; font-weight: 600; cursor: pointer; }
+        .btn-ver-mais:hover { background: #2563eb; color: #fff; }
+        .outras-dicas[hidden] { display: none; }
     </style>
 </head>
 <body>
@@ -73,31 +75,42 @@
             return el;
         };
 
-        // Data de hoje no formato AAAA-MM-DD (fuso local)
         const hojeISO = () => new Date().toLocaleDateString('sv-SE');
 
-        const formatarData = (iso) => iso.split('-').reverse().join('/');
+        // Bloco de dicas liberadas por dia
+        const BLOCO = 100;
 
-        function montarArtigo(d, { destaque = false, selo = 'Dica de hoje' } = {}) {
+        function calcularLimite(dicas) {
+            const hoje = hojeISO();
+            const ordenadas = [...dicas].sort((a, b) => a.data.localeCompare(b.data));
+            const primeira = ordenadas[0]?.data;
+            if (!primeira) return 0;
+
+            const d1 = new Date(primeira + 'T00:00:00');
+            const d2 = new Date(hoje + 'T00:00:00');
+            const diasPassados = Math.max(0, Math.floor((d2 - d1) / 86400000));
+
+            const passadas = ordenadas.filter(d => d.data <= hoje).length;
+            const futurasLiberadas = (diasPassados + 1) * BLOCO;
+
+            return Math.min(ordenadas.length, passadas + futurasLiberadas);
+        }
+
+        function montarArtigo(d, { destaque = false, selo = '' } = {}) {
             const artigo = criar('article');
             artigo.className = 'content-section' + (destaque ? ' dica-hoje' : ' dica-anterior');
-            artigo.id = 'dica-' + d.data;
 
-            if (destaque) {
+            if (destaque && selo) {
                 const badge = criar('span', selo);
                 badge.className = 'badge-hoje';
                 artigo.append(badge);
             }
-
-            const data = criar('time', formatarData(d.data));
-            data.dateTime = d.data;
 
             const passos = criar('ol');
             passos.append(...d.passos.map(p => criar('li', p)));
 
             artigo.append(
                 criar('h2', d.titulo),
-                data,
                 criar('p', d.texto),
                 passos
             );
@@ -111,47 +124,60 @@
             }
 
             const hoje = hojeISO();
-
-            // Ordena da data mais recente para a mais antiga
             const ordenadas = [...dicas].sort((a, b) => b.data.localeCompare(a.data));
 
-            // 1) Dica exata de hoje
-            const doDia = ordenadas.find(d => d.data === hoje);
+            const limite = calcularLimite(dicas);
+            const visiveis = ordenadas.slice(0, limite);
 
-            // 2) Última publicada (data < hoje)
-            // 3) Próxima futura (menor data > hoje)
+            const doDia = visiveis.find(d => d.data === hoje);
+
             let destaque, selo;
-
             if (doDia) {
                 destaque = doDia;
                 selo = 'Dica de hoje';
             } else {
-                const passadas = ordenadas.filter(d => d.data < hoje);
+                const passadas = visiveis.filter(d => d.data < hoje);
                 if (passadas.length) {
                     destaque = passadas[0];
                     selo = 'Última dica publicada';
                 } else {
-                    destaque = ordenadas[ordenadas.length - 1];
+                    destaque = visiveis[visiveis.length - 1];
                     selo = 'Próxima dica';
                 }
             }
 
-            const anteriores = ordenadas.filter(d => d !== destaque);
+            const restantes = visiveis.filter(d => d !== destaque);
 
             const fragmento = document.createDocumentFragment();
             fragmento.append(montarArtigo(destaque, { destaque: true, selo }));
 
-            if (anteriores.length) {
+            if (restantes.length) {
+                const botao = criar('button', `Ver ${restantes.length} dicas`);
+                botao.className = 'btn-ver-mais';
+                botao.type = 'button';
+
+                const containerOutras = criar('div');
+                containerOutras.className = 'outras-dicas';
+                containerOutras.hidden = true;
+
                 const titulo = criar('h2', 'Outras dicas');
                 titulo.className = 'titulo-anteriores';
-                fragmento.append(titulo);
-                anteriores.forEach(d => fragmento.append(montarArtigo(d)));
+                containerOutras.append(titulo);
+                restantes.forEach(d => containerOutras.append(montarArtigo(d)));
+
+                botao.addEventListener('click', () => {
+                    containerOutras.hidden = !containerOutras.hidden;
+                    botao.textContent = containerOutras.hidden
+                        ? `Ver ${restantes.length} dicas`
+                        : 'Esconder dicas';
+                });
+
+                fragmento.append(botao, containerOutras);
             }
 
             lista.replaceChildren(fragmento);
         }
 
-        // Carrega o JSON uma vez e renderiza
         fetch('dicas.json', { cache: 'no-cache' })
             .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
             .then(dicas => {
@@ -162,7 +188,6 @@
                 lista.textContent = 'Não foi possível carregar as dicas. Atualize a página.';
             });
 
-        // Se a aba ficar aberta e o dia virar, atualiza sozinha
         let dataAtual = hojeISO();
         setInterval(() => {
             const agora = hojeISO();
@@ -172,7 +197,6 @@
             }
         }, 60 * 1000);
 
-        // Ao voltar para a aba, garante que a dica do dia está atualizada
         document.addEventListener('visibilitychange', () => {
             if (!document.hidden && dicasCache) {
                 const agora = hojeISO();
