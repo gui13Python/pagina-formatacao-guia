@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dicas de Windows toda semana | Guia Windows</title>
+    <meta name="description" content="Dicas curtas e práticas para deixar o Windows rápido, seguro e organizado. Uma dica nova toda semana.">
+    <link rel="canonical" href="https://pagina-formatacao-guia.vercel.app/dicas.html">
+    <link rel="stylesheet" href="style.css">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7348272036985298" crossorigin="anonymous"></script>
+    <meta name="google-adsense-account" content="ca-pub-7348272036985298">
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62WZRMPEMV"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-62WZRMPEMV');
+        gtag('config', 'AW-11357430773');
+    </script>
+    <style>
+        .logo-text { font-size: 1.5rem; font-weight: 700; }
+        .footer-bottom a { color: #fff; text-decoration: underline; }
+        .dicas { max-width: 760px; margin: 0 auto; padding-top: 2rem; padding-bottom: 3rem; }
+        .dicas .content-section { scroll-margin-top: 90px; }
+        .dicas time { display: block; opacity: .7; font-size: .9rem; }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <nav class="main-nav">
+                <div class="logo"><a href="index.html" class="logo-text">Guia Windows</a></div>
+                <button class="mobile-menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Guia completo</a></li>
+                    <li><a href="dicas.html">Dicas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container dicas">
+            <h1>Dicas de Windows</h1>
+            <p>Uma dica nova toda semana, para cuidar do seu PC depois da formatação.</p>
+            <div id="lista"><p>Carregando as dicas…</p></div>
+            <div class="ad-container">
+                <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7348272036985298" data-ad-slot="3068825197" data-ad-format="auto" data-full-width-responsive="true"></ins>
+                <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container"><div class="footer-bottom"><p>&copy; Guia Windows. Todos os direitos reservados.</p><p><a href="privacidade.html">Política de Privacidade</a></p></div></div>
+    </footer>
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">↑</button>
+    <script src="script.js" defer></script>
+
+    <script>
+    const lista = document.getElementById('lista');
+    const criar = (tag, texto) => {
+        const el = document.createElement(tag);
+        if (texto) el.textContent = texto;
+        return el;
+    };
+
+    fetch('dicas.json', { cache: 'no-cache' })
+        .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(dicas => {
+            const hoje = new Date().toLocaleDateString('sv-SE'); // AAAA-MM-DD
+            const publicadas = dicas
+                .filter(d => d.data <= hoje)
+                .sort((a, b) => b.data.localeCompare(a.data));
+
+            lista.replaceChildren(...publicadas.map(d => {
+                const artigo = criar('article');
+                artigo.className = 'content-section';
+                artigo.id = 'dica-' + d.data;
+                const data = criar('time', d.data.split('-').reverse().join('/'));
+                data.dateTime = d.data;
+                const passos = criar('ol');
+                passos.append(...d.passos.map(p => criar('li', p)));
+                artigo.append(criar('h2', d.titulo), data, criar('p', d.texto), passos);
+                return artigo;
+            }));
+            if (!publicadas.length) lista.textContent = 'A primeira dica sai em breve.';
+        })
+        .catch(() => {
+            lista.textContent = 'Não foi possível carregar as dicas. Atualize a página.';
+        });
+    </script>
+</body>
+</html>
